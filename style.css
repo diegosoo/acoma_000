@@ -1,0 +1,195 @@
+.center{
+    background-color:rgb(32, 177, 121);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+
+h1{
+  display: block;
+  border-bottom: 3px solid rgba(255, 0, 0, 0.39);width: 200px;
+  text-decoration-color: rgb(236, 16, 16);
+  font-weight: 800;
+  text-shadow: 3px 3px 5px rgb(255, 0, 0);
+}
+#f1{
+    color:blanchedalmond;
+    text-shadow: 4px 4px 5px rgb(202, 0, 0);
+    border-bottom: none;
+    background-image:url(imges/green-flower.gif);
+    overflow: hidden;
+    background-position-x:center;
+    background-position-y: -50px;
+    background-repeat: no-repeat;
+    background-size: 500px;
+    text-align: center;
+    border-radius: 29px;
+    width: 500px;
+}
+
+
+body{
+    background-color:cadetblue;
+    box-sizing: border-box;
+  
+}
+
+h2{
+    color: rgb(255, 231, 231); background-color: rgb(197, 202, 122);
+}
+p{
+    box-shadow: 2px 2px 5px black;
+    color: rgb(0, 0, 0); background-color: rgb(153, 139, 105);
+}
+
+
+#astol{background-color: rgb(145, 201, 206) ;width: 400px; align-self:auto;}
+
+.container{
+    display: grid;
+    grid-template-columns: auto;
+    gap: 10px
+}
+
+.box2{
+    background-color: goldenrod;
+    width: 50%;
+    height: 300px;
+    text-align: center;
+    float: left; 
+    box-sizing: border-box;
+    padding: 20px;
+    border: solid 2px;
+    border-radius: 25px;
+    overflow: auto;
+}
+
+
+.t1{
+    border: 2px solid white;
+    padding: 5px;
+    float:inline-start;
+}
+
+.ass a{
+    display: block;
+}
+
+
+
+
+#lis{
+    color: aqua;
+}
+
+#drinks p{
+    color: rgb(255, 0, 157);
+    background-color: cadetblue ;
+    border: solid 23px;
+    display: none;
+}
+
+#drinks:hover p{
+    display: block;
+    border: solid 4px; 
+    border-color: rgb(224, 189, 189);
+    color: blueviolet;
+}
+
+
+
+
+
+
+
+#drinks:active{
+    color: red;
+}
+
+#drinks:visited{
+    color: gray;
+}
+#lis li:hover{
+    color: purple;
+}
+
+
+.moov{
+    text-align: center;
+}
+
+.moov a{
+    color:white ;
+    text-decoration: none;
+    padding: 6px;
+    background-color: black;
+    border-radius: 25px;
+}
+
+.moov a.active{
+    background-color: rgb(0, 0, 0);
+    color: lawngreen;
+}
+
+.moov a:hover:not(.active){
+    background-color: rgb(82, 82, 82);
+}
+
+.moov a.active:hover{
+    background-color: rgb(128, 26, 26);
+}
+
+
+
+
+.f4:hover a{
+    display: block;
+    box-sizing: border-box;
+    color: blueviolet;
+    width: min-content;
+    background-color: blanchedalmond;
+    box-shadow: 2px 2px 5px black;
+    display: block;
+}
+
+.f5 a{
+    color: aqua;
+    text-decoration: none;
+    background-color: bisque;
+    border: solid 2px;
+    box-sizing: border-box;
+    display: none;
+    width: min-content;
+}
+
+.menu{
+    text-align: center;
+}
+
+.menu button{
+    text-align: center;
+    background-color: #ff69b4;
+    color: aqua;
+}
+
+
+.order ul{
+    background-color: gray;
+    list-style-type: none;
+    overflow: hidden;
+    padding: none;
+    margin: none;
+    text-align: center;
+}
+
+.order a{
+    color: blanchedalmond;
+    padding: 15px;
+    text-align: center;
+    text-decoration: none;
+    
+}
+
+.order li{
+    float: left;
+}
